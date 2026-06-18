@@ -19,7 +19,7 @@
         #define PIN_WAKEUP  14  // Wake-up on button press. NOTE: before changing this, check/change the pins in "EnvSensorTerminal::sleep"
     /***************/
     #define WAKEUP_TIME_MS               (10*1000)    // Milliseconds that should stay awake after button press
-    #define SLEEP_TIME_SECS              (15*60)      // Seconds the controller should sleep between sensors reporting
+    #define SLEEP_TIME_SECS              (30*60)      // Seconds the controller should sleep between sensors reporting
     #define SLEEP_TIME_SECS_CRITICAL_BAT (7*24*60*60) // Seconds the controller should sleep when battery is critical (TTGO Lora32 does not have low-voltage power cuttoff)
 #elif defined(STANDALONE_SPRIGLABS)
     #define USE_NETWORK

@@ -6,7 +6,7 @@
 
 #define PINI_TAG_EMT    "terminal"
 
-#define RADIO_ID    1  // TODO: This must be changed, via a Web interface will be good and saved to flash
+#define RADIO_ID    0  // TODO: This must be changed, via a Web interface will be good and saved to flash
 
 void EnvSensorTerminal::init() {
     sensorsInit();
@@ -16,7 +16,7 @@ void EnvSensorTerminal::init() {
     if (m_manualWakeUp) {   // TODO: improve this logic
         oledInit();
     }
-    LOG_I(PINI_TAG_EMT, "Terminal radio ID: [%d]", myRadioId());
+    LOG_I(PINI_TAG_EMT, "Terminal radio ID: [%llu]", myRadioId());
     m_initEndAt = getMillis();
 }
 

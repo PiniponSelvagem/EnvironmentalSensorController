@@ -125,7 +125,8 @@ void EnvSensorTerminal::sleep() {
         Wire.endTransmission();
     }
 
-    LOG_I(PINI_TAG_EMT, "Sleeping...");
+    /* LoRa module turn off */
+    p_lora.disable();
 
     /* "Turn OFF" pins to reduce battery consumption during sleep */
     /* This pins where tested for TTGO Lora32 */
@@ -157,6 +158,7 @@ void EnvSensorTerminal::sleep() {
     pinMode(39,INPUT);
     /* END of "Turn OFF" pins */
 
+    LOG_I(PINI_TAG_EMT, "Sleeping...");
     esp_deep_sleep_start();
 }
 
